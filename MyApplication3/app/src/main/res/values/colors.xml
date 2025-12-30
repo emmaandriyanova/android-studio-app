@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Oxocarbon Dark - Theme Colors -->
+    <!-- These are the core colors for your app's theme -->
+    <color name="primary">#42be65</color>        <!-- base07: Primary brand color -->
+    <color name="on_primary">#000000</color>     <!-- base00: Text/icons on primary -->
+    <color name="primary_container">#262626</color> <!-- base01: Container for primary -->
+    <color name="on_primary_container">#08bdba</color> <!-- base07: Text on primary container -->
+
+    <color name="secondary">#3ddbd9</color>       <!-- base08: Secondary brand color -->
+    <color name="on_secondary">#000000</color>    <!-- base00: Text/icons on secondary -->
+    <color name="secondary_container">#262626</color> <!-- base01: Container for secondary -->
+    <color name="on_secondary_container">#3ddbd9</color> <!-- base08: Text on secondary container -->
+
+    <color name="tertiary">#be95ff</color>        <!-- base0E: Tertiary/accent color -->
+    <color name="on_tertiary">#000000</color>     <!-- base00: Text/icons on tertiary -->
+    <color name="tertiary_container">#262626</color> <!-- base01: Container for tertiary -->
+    <color name="on_tertiary_container">#be95ff</color> <!-- base0E: Text on tertiary container -->
+
+    <color name="error">#ee5396</color>           <!-- base0A: Error state color -->
+    <color name="on_error">#000000</color>        <!-- base00: Text/icons on error -->
+    <color name="error_container">#262626</color> <!-- base01: Container for error -->
+    <color name="on_error_container">#ee5396</color> <!-- base0A: Text on error container -->
+
+    <!-- Surface & Background Colors -->
+    <color name="background">#000000</color>      <!-- base00: App background -->
+    <color name="on_background">#f2f4f8</color>   <!-- base05: Text/icons on background -->
+
+    <color name="surface">#000000</color>         <!-- base00: Surface color (cards, sheets) -->
+    <color name="on_surface">#f2f4f8</color>     <!-- base05: Text/icons on surface -->
+
+    <color name="surface_variant">#262626</color> <!-- base01: Variant surface color -->
+    <color name="on_surface_variant">#dde1e6</color> <!-- base04: Secondary text on surface -->
+
+    <color name="outline">#393939</color>         <!-- base02: Outlines, dividers -->
+    <color name="outline_variant">#525252</color> <!-- base03: Subtler outlines -->
+
+    <!-- Text & Icon Colors -->
+    <color name="text_primary">#f2f4f8</color>    <!-- base05: Primary text -->
+    <color name="text_secondary">#dde1e6</color>  <!-- base04: Secondary text -->
+    <color name="text_disabled">#525252</color>   <!-- base03: Disabled text -->
+    <color name="text_inverse">#000000</color>    <!-- base00: Text on accent backgrounds -->
+
+    <!-- Additional Accent/Utility Colors -->
+    <color name="accent_blue">#33b1ff</color>     <!-- base0B: Blue accent -->
+    <color name="accent_pink">#ff7eb6</color>     <!-- base0C: Pink accent -->
+    <color name="accent_green">#42be65</color>    <!-- base0D: Green/success accent -->
+    <color name="accent_cyan">#3ddbd9</color>     <!-- base08: Cyan accent -->
+    <color name="accent_orange">#78a9ff</color>   <!-- base09: Orange accent (note: original is blue-ish) -->
+    <color name="accent_sky">#82cfff</color>      <!-- base0F: Sky blue accent -->
+</resources>
